@@ -21,7 +21,7 @@
 
 `ant clean pack`
 
-## Run the wallet
+### Run the wallet
 After running the `ant pack` command, in the `pack` folder there should be an archive file - `aion_ui.tar.gz`.
 
 Unpack the archive and enter the extracted folder
