@@ -21,14 +21,16 @@
 
 `ant clean pack`
 
-### Run the wallet
+***
+
+# Running the wallet
 After running the `ant pack` command, in the `pack` folder there should be an archive file - `aion_ui.tar.gz`.
 
 Unpack the archive and enter the extracted folder
 
 Start the wallet by running `./aion_ui.sh`
 
-## Starting in the IDE
+# Starting in the IDE
 The project needs as dependencies all the `jar` files in the `lib` and `mod` directories.
 
 The `mod` directory contains aion core module jars, while `lib` contains other jars that are considered public libraries
