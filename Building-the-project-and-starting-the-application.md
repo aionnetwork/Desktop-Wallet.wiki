@@ -30,6 +30,8 @@ Unpack the archive and enter the extracted folder
 
 Start the wallet by running `./aion_ui.sh`
 
+***
+
 # Starting in the IDE
 The project needs as dependencies all the `jar` files in the `lib` and `mod` directories.
 
