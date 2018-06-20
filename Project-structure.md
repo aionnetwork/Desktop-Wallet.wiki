@@ -39,3 +39,6 @@ This folder contains the resources needed by the production code to operate. The
 * Native resources - these are platform-specific compiled libraries used for encryption, hashing and communication
 * UI resources - these are FXML files that describe the UI components, css files for styling and icons used in the project
 ### `test/java`
+This folder contains the test sources
+### `test/resources`
+This folder contains the resources needed by the test code to operate. They are mostly native libraries that need to be loaded by the tests
