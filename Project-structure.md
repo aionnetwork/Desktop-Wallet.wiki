@@ -42,3 +42,8 @@ This folder contains the resources needed by the production code to operate. The
 This folder contains the test sources
 ### `test/resources`
 This folder contains the resources needed by the test code to operate. They are mostly native libraries that need to be loaded by the tests
+
+***
+
+# Limitations
+Due to the fact that the project needs some native libraries to function properly, and we only have said libraries for the Linux platform, the UI is currently usable only on Linux platforms.
