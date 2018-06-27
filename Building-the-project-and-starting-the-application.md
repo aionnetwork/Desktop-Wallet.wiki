@@ -17,6 +17,10 @@
 
 `cd aion_ui`
 
+**2'.** Optional step - checkout desired revision (default revision is `master`)
+
+`git checkout <revision>`
+
 **3.** Create deployable archive
 
 `ant clean pack`
